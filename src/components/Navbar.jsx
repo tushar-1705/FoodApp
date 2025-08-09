@@ -1,7 +1,7 @@
 import React, { useContext, useEffect } from "react";
 import { FaSearch } from "react-icons/fa";
 import { IoMdCart } from "react-icons/io";
-import { DataContext } from "../context/userContext";
+import { DataContext } from "../context/UserContext";
 import { food_items } from "../food";
 import { useSelector } from "react-redux";
 

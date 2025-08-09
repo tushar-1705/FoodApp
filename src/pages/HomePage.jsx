@@ -4,7 +4,7 @@ import { categories } from "../Category";
 import Card from "../components/Card";
 import Card2 from "../components/Card2";
 import { food_items } from "../food";
-import { DataContext } from "../context/userContext";
+import { DataContext } from "../context/UserContext";
 import { useSelector } from "react-redux";
 import { toast } from "react-toastify";
 

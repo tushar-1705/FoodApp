@@ -25,7 +25,7 @@ const Navbar = () => {
         {/* Logo & Name - Left Side */}
         <div className="flex items-center">
           <h1 className="text-pink-800 text-2xl sm:text-3xl md:text-4xl font-bold tracking-wide">
-            JAY'S
+            <img src="https://static.vecteezy.com/system/resources/previews/026/189/458/non_2x/chef-mascot-logo-with-crosshand-vector.jpg" alt="" height={50} width={50} style={{borderRadius:50}}/>
           </h1>
           <div className="flex flex-col px-2">
             <span className="text-pink-800 text-sm sm:text-base md:text-lg font-semibold">
